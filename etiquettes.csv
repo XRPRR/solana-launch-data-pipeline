@@ -1,0 +1,5 @@
+# Adresses connues pour classer les financeurs.
+# type : exchange / swap_instantane / bridge / mixeur
+# Les bridges sont aussi reconnus automatiquement par le nom du programme utilisé.
+# N'ajoute ici que des adresses dont la source est vérifiable (explorateur, doc officielle).
+adresse,type,nom,source

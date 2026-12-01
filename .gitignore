@@ -1,0 +1,10 @@
+# Secrets : ne JAMAIS envoyer sur git
+.env
+
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Données collectées (trop grosses, et recalculables)
+data/
